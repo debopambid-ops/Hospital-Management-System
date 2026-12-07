@@ -1,0 +1,6 @@
+
+# Java JDK installation
+/oracleJdk-27/
+*.class
+/out/
+
