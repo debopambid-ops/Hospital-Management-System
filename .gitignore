@@ -4,3 +4,7 @@
 *.class
 /out/
 
+
+# Hospital Management System build output
+/HospitalManagementSystem/out/
+
